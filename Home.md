@@ -7,7 +7,7 @@ Waschimmo ist eine DIY Plattenwaschmaschine. Die Konstruktion wurde vom [Sauguin
 Meine Waschimmo basiert auf einem defekten Dual 1218. Allerdings kann praktisch jeder Plattenspieler verwendet werden, der genügend Drehmoment aufbringt. Auch ein Eigenbau des Plattentellerantriebs, sowie des Absaugarms wäre denkbar, falls man dafür keinen Plattenspieler opfern möchte. Seid kreativ!
 
 ### Die Hardwarekomponenten
-* [Gehäuse]
+* [[Gehäuse]]
 * [Bürstenhalter]
 * [Absaugpumpe]
 * [Absaugarm]
