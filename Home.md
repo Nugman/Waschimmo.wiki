@@ -1,4 +1,4 @@
-# Willkommen bei der Waschimmo Dokumentation
+## Willkommen bei der Waschimmo Dokumentation
 
-## Über das Projekt
+### Über das Projekt
 Waschimmo ist eine DIY Plattenwaschmaschine. 
