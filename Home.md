@@ -8,10 +8,10 @@ Meine Waschimmo basiert auf einem defekten Dual 1218. Allerdings kann praktisch 
 
 ### Die Hardwarekomponenten
 * [[Gehäuse]]
-* [Bürstenhalter]
-* [Absaugpumpe]
-* [Absaugarm]
-* [Lift]
-* [Wasserabscheider]
-* [Steuerung]
+* [[Bürstenhalter]]
+* [[Absaugpumpe]]
+* [[Antrieb des Saugarm|Absaugarm]]
+* [[Liftantrieb]]
+* [[Wasserabscheider]]
+* [[Steuerung]]
 
