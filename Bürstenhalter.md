@@ -1,5 +1,3 @@
-##Bürstenhalter
-
 Der Bürstenhalter besteht aus einem Rundstab aus Buche, in den ich eine 5mm breite Nut gefräst habe. Danach erhielt der Rundstab noch eine 3mm Bohrung für die Achse und wurde  schwarz lackiert. Das Aluprofil habe ich auf ca. 170mm abgelängt. Die Länge hängt natürlich von der genauen Montageposition des Bürstenhalters (Rundstab) ab.
 
 In das Alu-Profil habe ich zwei Löcher gebohrt und darin M3 Gewinde geschnitten. Die Bürste selbst bekam Langlöcher, so dass man sie einfach zur Platte ausrichten kann damit sie plan aufliegt.  
