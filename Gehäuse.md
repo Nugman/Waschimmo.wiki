@@ -4,12 +4,12 @@ Für das Gehäuse habe ich mir im Baumarkt Holz passend zuschneiden lassen. Da i
 
 Für das Gehäuse habe ich Multiplex Birke genommen. Der Holzzuschnitt hatte folgende Maße:
 
-je 2x:
-Front + Rückseite: 378 x 250 x 15
-Seitenteile: 363 x 250 x 21
-Deckel + Boden: 378 x 333 x 15
+je 2x:  
+Front + Rückseite: 378 x 250 x 15  
+Seitenteile: 363 x 250 x 21  
+Deckel + Boden: 378 x 333 x 15  
 
-So wird das Gehäuse 420mm breit und hat damit HiFi-Standardmaß.
+So wird das Gehäuse 420mm breit und hat damit HiFi-Standardmaß.  
 Front-, Rückseite und Seitenteile habe ich mit dem Exzenterschleifer mehrmals geschliffen (120, 180 und 320er Papier), gründlich entstaubt und mit Holzlasur (Farbe: Mahagoni) behandelt. Der Deckel wurde schwarz lackiert. Je gründlicher der Vorschliff ist, desto besser wird das Ergebnis der Lackierung. Wer mag, kann auch Beizen und Klarlackieren oder sich an einem Schleiflack versuchen. Es empfiehlt sich jedoch, einen Lack bzw. eine Lasur zu wählen, die später resistent gegen alkoholische Lösungsmittel ist, da der Lack potentiell in Kontakt mit der Reinigungsflüssigkeit kommt. Schellack ist daher nicht geeignet.
 
 An die Seitenteile habe ich 15mm von oben bzw. unten noch 20mm starke Viereckleisten angebracht, um Deckel und Boden bündig einsetzen zu können. Seitenteile sowie Vorder- und Rückseite wurden mit Fugenleim verklebt und durch Zwingen fixiert. Der Deckel wurde später verleimt (s.u.), der Boden mit Einschraubmuttern (Rampa-Muttern) und Schrauben M5x20 verschraubt.
