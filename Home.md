@@ -15,10 +15,10 @@ Ich übernehme keine Haftung für Fehler in dieser Dokumentation oder für Schä
 
 ### Die Hardwarekomponenten
 * [[Gehäuse]]
-* [[Vorbereitung des Plattenspielers|Plattenspieler]]
+* [[Vorbereitung des Plattenspielers]]
 * [[Bürstenhalter]]
 * [[Absaugpumpe]]
-* [[Antrieb des Saugarmes|Absaugarm]]
+* [[Antrieb des Saugarmes]]
 * [[Liftantrieb]]
 * [[Wasserabscheider]]
 * [[Steuerung]]
