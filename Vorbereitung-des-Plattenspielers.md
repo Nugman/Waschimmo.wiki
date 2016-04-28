@@ -1,5 +1,3 @@
-##Vorbereitung des Plattenspielers
-
 Vom Plattenspieler benötigen wir nur den Plattenteller sowie dessen Antrieb, den Tonarm und den Lift. Da Tonarm und Lift per Servo angesteuert werden, stören evtl. vorhandene Automatikfunktionen nur und sollten daher entfernt werden.
 
 [Bild]
