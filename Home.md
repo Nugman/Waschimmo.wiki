@@ -18,7 +18,7 @@ Ich übernehme keine Haftung für Fehler in dieser Dokumentation oder für Schä
 * [[Vorbereitung des Plattenspielers|Plattenspieler]]
 * [[Bürstenhalter]]
 * [[Absaugpumpe]]
-* [[Antrieb des Saugarm|Absaugarm]]
+* [[Antrieb des Saugarmes|Absaugarm]]
 * [[Liftantrieb]]
 * [[Wasserabscheider]]
 * [[Steuerung]]
