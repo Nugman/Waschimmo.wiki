@@ -6,9 +6,7 @@ Für das Gehäuse habe ich Multiplex Birke genommen. Der Holzzuschnitt hatte fol
 
 je 2x:
 Front + Rückseite: 378 x 250 x 15
-
 Seitenteile: 363 x 250 x 21
-
 Deckel + Boden: 378 x 333 x 15
 
 So wird das Gehäuse 420mm breit und hat damit HiFi-Standardmaß.
