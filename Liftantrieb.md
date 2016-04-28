@@ -5,4 +5,4 @@ Zur Ansteuerung der Lifthydraulik verwende ich die originale Wippe. Diese habe i
 
 Um den Lift auszulösen schwenkt das Servo bei mir von 0 bis 40 Grad. Je nach den mechanischen Gegebenheiten muss die Endposition des Servo in den Funktionen liftArm() und lowerArm() angepasst werden.
 
-Alternativ zum Servo wäre hier auch eine Ansteuerung der Wippe über einen Elektromagneten (Push-Magnet) denkbar.
+Alternativ zum Servo wäre hier auch eine Ansteuerung der Wippe über einen Elektromagneten (Push-Magnet) denkbar. Je nach den Anschlusswerten des Magneten müsste dieser ggf. auch über ein Relais geschaltet werden.
