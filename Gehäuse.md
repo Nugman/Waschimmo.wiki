@@ -1,5 +1,3 @@
-##Gehäuse
-
 Für das Gehäuse habe ich mir im Baumarkt Holz passend zuschneiden lassen. Da ich die Haube des 1218 weiterverwenden wollte, habe ich Breite und Tiefe der Original-Zarge übernommen. Die Hebeleien auf der Unterseite des Chassis bauen ca. 8cm hoch. Damit für die ca. 15cm hohe Pumpe genug Platz ist, habe ich das Gehäuse 25cm hoch gebaut. Bei Verwendung einer anderen Pumpe oder eines anderen Plattenspielers kann man dieses Maß daher nach Bedarf anpassen.
 
 Für das Gehäuse habe ich Multiplex Birke genommen. Der Holzzuschnitt hatte folgende Maße:
