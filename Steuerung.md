@@ -1,0 +1,27 @@
+Herz der Steuerelektronik ist ein Arduino Nano. Er verarbeitet die Tastendrücke und steuert das LCD sowie das Waschprogramm. Letzteres läuft sequentiell ab, ist also verhältnismäßig simpel.
+Alle benötigten Bauteile (Treiberstufen usw.) sind auf der Relaisplatine bereits enthalten. Die Schaltung beschränkt sich daher auf die Verkabelung der Komponenten.
+
+Anfangs hatte ich große Probleme mit Störungen im LCD: Sobald der Motor oder die Pumpe anlief, waren nur noch Hieroglyphen auf dem Display. Dies konnte ich durch die Verwendung eines I2C-LCD sowie durch abgeschirmte Kabel beheben. Außerdem habe ich der Pumpe einen Entstörkondensator (RC-Glied) verpasst.
+
+[Bild]
+
+Die Taster sind auf einer Lochrasterplatine verlötet. Die Platine selbst ist mit Abstandsröllchen von hinten an das Aluprofil am Gehäuse geklebt. Die Eingänge für die Taster sind per Software als Pullup ausgelegt, die Taster schalten also gegen Masse. 
+
+[Bild]
+
+Die Verteilung von 5V für Arduino, Relais und Servos geschieht mittels einer Streifenrasterplatine. Der Arduino sitzt auf einem Sockel in der Mitte. Auf den Streifen sind Lötnägel angelötet, die mit passenden Steckern zur Peripherie verkabelt sind. Natürlich kann man hier auch eine Lochrasterplatine nehmen.
+
+
+###Stückliste
+* Netzteil 5V/2A (10W)
+* Arduino Nano
+* Arduino Relaisplatine (2fach)
+* LCD mit I2C Interface
+* 4 Taster (1x Ein)
+* 1 Lochrasterplatine
+* 1 Streifenrasterplatine
+* Abstandsröllchen aus Kunststoff
+* Befestigungsschrauben
+* geschirmtes Buskabel
+* Lötnagel 1mm 
+* Lötstecker 1mm
