@@ -11,3 +11,6 @@ Auch den Lifthebel habe ich verschont. Falls etwas schief geht, kann man so im N
 
 ![](https://github.com/Nugman/Waschimmo/blob/master/img/CIMG4507.JPG)
 
+Da wir hier mit Netzspannung hantieren und die Reinigungsflüssigkeit auch mal daneben laufen kann wenn man unachtsam ist, habe ich das Chassis mit einer [Schutzleiterschraube](http://www.aberklardoch.de/pdf/pe_anschluss.pdf) geerdet. 
+
+![](https://github.com/Nugman/Waschimmo/blob/master/img/CIMG4514.JPG)
