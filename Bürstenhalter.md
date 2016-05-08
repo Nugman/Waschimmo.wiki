@@ -18,7 +18,7 @@ Dass ich hier Carbon verwendet habe, liegt schlicht daran, dass ich davon noch R
 ![](https://github.com/Nugman/Waschimmo/blob/master/img/CIMG4484.JPG)
 
 
-Die "Gabel" am Ende der Schubstange habe ich aus einem "Stopperclip" gebastelt. Dieser stammt aus dem Drachenbau und wird üblicherweise dazu verwendet, das Gestänge zu fixieren. Wer so ein Teil nicht zur Hand hat, muss sich etwas entsprechendes Schnitzen. Die Bürste soll jedenfalls später nur locker aufliegen, damit man sie zum Auflegen der LP wegklappen kann.
+Die "Gabel" am Ende der Schubstange habe ich aus einem [Stopperclip](http://www.drachenmarkt.de/epages/DRACHENMARKT.sf/de_DE/?ObjectPath=/Shops/DRACHENMARKT/Products/121-008) gebastelt. Dieser stammt aus dem Drachenbau und wird üblicherweise dazu verwendet, das Gestänge zu fixieren. Wer so ein Teil nicht zur Hand hat, muss sich etwas entsprechendes Schnitzen. Die Bürste soll jedenfalls später nur locker aufliegen, damit man sie zum Auflegen der LP wegklappen kann.
 
 
 
