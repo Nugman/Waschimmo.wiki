@@ -1,6 +1,6 @@
 Für den Saugarm muss der Tonarm herhalten. Das Gegengewicht kann entfernt werden, da wir den Arm über den Lift anheben, er aber in abgesenktem Zustand genug Druck auf die Platte ausüben muss damit die Saugdüse satt aufliegt.
 
-Für die Saugdüse habe ich mit Heißkleber eine kleine Alu-Platte auf die Headshell geklebt. Diese Platte hat eine Bohrung von 5mm, durch die ein ebenso starkes Carbonrohr gesteckt wird. 
+Für die Saugdüse habe ich mit Heißkleber eine kleine Alu-Platte auf die Headshell geklebt. Diese Platte hat eine Bohrung von 5mm, durch die ein ebenso starkes Carbonrohr gesteckt wird. Das Carbonrohr hatte ich noch im Fundus. Jedes andere Material tut es genauso.
 
 ![](https://github.com/Nugman/Waschimmo/blob/master/img/CIMG4490.JPG)
 
@@ -9,6 +9,7 @@ Der obere Schlauch wird mit Kabelbindern am Tonarm entlang nach hinten geführt 
 
 
 **Stückliste:**
+- 2,5cm Rohr (3mm innen / 5mm außen)
 - 1m Silikonschlauch, Innendurchmesser 3mm, z.B. https://www.conrad.de/de/reely-silikonkraftstoff-schlauch-transparent-innen-32-mm-234756.html
 - Alu-Blech 15x30x2mm (Abschnitt des Alu-Bedienfeldes)
 
