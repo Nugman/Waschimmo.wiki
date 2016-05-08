@@ -14,6 +14,9 @@ Je nach Aufbau der Hardware muss die Firmware noch den Gegenbenheiten angepasst 
 In Zeile 55 muss die Variable `innerPos` so gesetzt werden, dass der Absaugarm am äußeren Rand des Plattenlabels steht. In meinem Fall muss das Servo dazu auf 96° stehen (0° ist die Ruheposition über dem Tonarmhalter).
 Der korrekte Wert muss experimentell ermittelt werden. Ich habe mir dazu ein kleines Hilfsprogramm geschrieben, das den Servo an die jeweilige Position fährt. Den so ermittelten Wert übernimmt man in das Waschimmo-Programm.
 
+### Programmieren des Arduino
+Das Programm kann über die Arduino-Software ganz einfach per USB an den Arduino übertragen werden. Detaillierte Anleitungen dazu gibt es z.B. auf https://www.arduino.cc/en/main/howto.
+
 ## Bedienungsanleitung
 
 ### Menüstruktur
