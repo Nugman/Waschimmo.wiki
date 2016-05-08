@@ -4,14 +4,15 @@ In das Alu-Profil habe ich zwei Löcher gebohrt und darin M3 Gewinde geschnitten
 
 Die "Achse" besteht aus einer Schraube M3x25, die am Ende mit zwei Muttern gekontert ist. Damit das Aluprofil seitlich nicht zu viel Spiel hat, habe ich den Zwischenraum zwischen Aluprofil und Rundholz mit Unterlegscheiben gefüllt. Der Bürstenhalter sollte locker herunterklappen, aber seitlich nicht zu viel Spiel haben.
 
-[Zeichnung]
+![](https://github.com/Nugman/Waschimmo/blob/master/img/CIMG4473.JPG)
 
 Die Bürste wird mit den Rändelschrauben am Träger befestigt.  
 Der Klappmechanismus wird ebenfalls durch ein Modellbauservo angetrieben. Hier habe ich aus einem Carbonstab eine einfache Schubstange gebastelt. Dieser wird durch ein Carbonrohr mit passendem Innendurchmesser geführt, das in der Deckelplatte eingeklebt wird. Das Rohr darf nicht zu kurz sein, damit die Schubstange sauber geführt wird, es darf aber auch nicht zu lang sein, da der Servo die Stange wie ein Exzenter schiebt und das Ganze so auch seitwärts bewegt.  
 Evtl. hat ja hier jemand eine Idee, wie man die lineare Bewegung der Schubstange eleganter umsetzt.
 Dass ich hier Carbon verwendet habe, liegt schlicht daran, dass ich davon noch Reste herumliegen hatte. Im Prinzip lässt sich das genauso auch aus Holz (z.B. einem Schaschlikspieß), aus einem anderen Kunststoff oder aus Metall bauen.
 
-[Foto]
+![](https://github.com/Nugman/Waschimmo/blob/master/img/CIMG4484.JPG)
+
 
 Die "Gabel" am Ende der Schubstange habe ich aus einem "Stopperclip" gebastelt. Dieser stammt aus dem Drachenbau und wird üblicherweise dazu verwendet, das Gestänge zu fixieren. Wer so ein Teil nicht zur Hand hat, muss sich etwas entsprechendes Schnitzen. Die Bürste soll jedenfalls später nur locker aufliegen, damit man sie zum Auflegen der LP wegklappen kann.
 
