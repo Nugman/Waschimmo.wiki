@@ -26,7 +26,7 @@ Die "Gabel" am Ende der Schubstange habe ich aus einem "Stopperclip" gebastelt. 
 * 2x Mutter M3
 * Carbon-Rohr 3x5mm
 * Carbonstab 3mm
-* Stopperclip 10mm
+* Stopperclip 8mm
 * 2x Rändelschraube M3*6 mit Bund (DIN 464)
 * Bürste Tonar Wetgoat
 * Modellbauservo
