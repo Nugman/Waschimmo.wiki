@@ -19,6 +19,7 @@ Ich übernehme keine Haftung für Fehler in dieser Dokumentation oder für Schä
 * [[Bürstenhalter]]
 * [[Absaugpumpe]]
 * [[Antrieb des Saugarmes]]
+* [[Saugarm]]
 * [[Liftantrieb]]
 * [[Wasserabscheider]]
 * [[Steuerung]]
