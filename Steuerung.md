@@ -24,6 +24,6 @@ Die Verteilung von 5V für Arduino, Relais und Servos geschieht mittels einer St
 * 1 Streifenrasterplatine
 * Abstandsröllchen aus Kunststoff
 * Befestigungsschrauben
-* geschirmtes Buskabel
+* geschirmtes Buskabel (4pol. + Schirm)
 * Lötnagel 1mm 
 * Lötstecker 1mm
