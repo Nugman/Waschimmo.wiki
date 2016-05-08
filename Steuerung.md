@@ -15,7 +15,7 @@ Die Verteilung von 5V für Arduino, Relais und Servos geschieht mittels einer St
 
 
 ###Stückliste
-* Netzteil 5V/2A (10W)
+* [Netzteil 5V/2A (10W)](www.ebay.de/itm/231721323189)
 * [Arduino Nano](http://www.ebay.de/itm/201494369393)
 * [Arduino Relaisplatine (2fach)](www.ebay.de/itm/301683811040)
 * [LCD mit I2C Interface](www.ebay.de/itm/172108953824)
