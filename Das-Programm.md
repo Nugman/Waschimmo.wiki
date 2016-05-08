@@ -45,6 +45,7 @@ Hier wird der Saugarm so eingestellt, daß er über dem äußeren Rand der Platt
 
 ### Start
 Startet den Waschvorgang. Das Waschprogramm läuft sequentiell ab:
+
 1. Der Plattenteller läuft an. Man hat nun 10s Zeit um die Reinigungsflüssigkeit aufzutragen.
 2. Die Bürste wird gesenkt und die Wäsche läuft für die eingestellte Dauer.
 3. Die Bürste hebt sich und der Saugarm beginnt die Platte von innen nach außen zu trocknen.
