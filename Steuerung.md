@@ -1,13 +1,15 @@
 Herz der Steuerelektronik ist ein Arduino Nano. Er verarbeitet die Tastendrücke und steuert das LCD sowie das Waschprogramm. Letzteres läuft sequentiell ab, ist also verhältnismäßig simpel.
 Alle benötigten Bauteile (Treiberstufen usw.) sind auf der Relaisplatine bereits enthalten. Die Schaltung beschränkt sich daher auf die Verkabelung der Komponenten.
 
-Anfangs hatte ich große Probleme mit Störungen im LCD: Sobald der Motor oder die Pumpe anlief, waren nur noch Hieroglyphen auf dem Display. Dies konnte ich durch die Verwendung eines I2C-LCD sowie durch abgeschirmte Kabel beheben. Außerdem habe ich der Pumpe einen Entstörkondensator (RC-Glied) verpasst.
+![](https://github.com/Nugman/Waschimmo/blob/master/Waschimmo_Schaltplan.png)
 
-[Bild]
+Anfangs hatte ich große Probleme mit Störungen im LCD: Sobald der Motor oder die Pumpe anlief, waren nur noch Hieroglyphen auf dem Display. Dies konnte ich durch die Verwendung eines I2C-LCD sowie durch abgeschirmte Kabel beheben. Außerdem habe ich der Pumpe einen [Entstörkondensator](https://www.conrad.de/de/entstoer-kondensator-radial-bedrahtet-0047-f-rifa-1-st-456128.html) (RC-Glied) verpasst.
+
+![](https://github.com/Nugman/Waschimmo/blob/master/img/CIMG4500.JPG)
 
 Die Taster sind auf einer Lochrasterplatine verlötet. Die Platine selbst ist mit Abstandsröllchen von hinten an das Aluprofil am Gehäuse geklebt. Die Eingänge für die Taster sind per Software als Pullup ausgelegt, die Taster schalten also gegen Masse. 
 
-[Bild]
+![](https://github.com/Nugman/Waschimmo/blob/master/img/CIMG4529.JPG)
 
 Die Verteilung von 5V für Arduino, Relais und Servos geschieht mittels einer Streifenrasterplatine. Der Arduino sitzt auf einem Sockel in der Mitte. Auf den Streifen sind Lötnägel angelötet, die mit passenden Steckern zur Peripherie verkabelt sind. Natürlich kann man hier auch eine Lochrasterplatine nehmen.
 
