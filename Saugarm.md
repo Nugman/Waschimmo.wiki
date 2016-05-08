@@ -8,7 +8,7 @@ An dieses Rohr wird von beiden Seiten flexibler Silikonschlauch gesteckt. Das un
 Der obere Schlauch wird mit Kabelbindern am Tonarm entlang nach hinten geführt und mit dem [[Wasserabscheider]] verbunden.
 
 
-Stückliste:
-# 1m Silikonschlauch, Innendurchmesser 3mm, z.B. https://www.conrad.de/de/reely-silikonkraftstoff-schlauch-transparent-innen-32-mm-234756.html
-# Alu-Blech 15x30x2mm (Abschnitt des Alu-Bedienfeldes)
+**Stückliste:**
+- 1m Silikonschlauch, Innendurchmesser 3mm, z.B. https://www.conrad.de/de/reely-silikonkraftstoff-schlauch-transparent-innen-32-mm-234756.html
+- Alu-Blech 15x30x2mm (Abschnitt des Alu-Bedienfeldes)
 
