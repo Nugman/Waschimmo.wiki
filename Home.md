@@ -11,7 +11,7 @@ Grundsätzlich kann das Projekt von Jedermann nachgebaut werden. Ein paar handwe
 
 **Teile der Schaltung arbeiten mit Netzspannung! Hierbei ist immer größte Vorsicht angesagt! Wer selbst eine Waschimmo bauen will, muß unbedingt die entsprechenden VDE-Vorschriften kennen und beachten! In Zweifelsfällen ist immer ein Fachmann zu Rate zu ziehen bzw. unter fachkundiger Aufsicht zu arbeiten!**
 
-Ich übernehme keine Haftung für Fehler in dieser Dokumentation oder für Schäden, die durch Nachahmen oder Ignorieren der Projektdokumentation entstehen. Was auch immer passiert, lieber Leser: Du bist selber Schuld!
+**Ich übernehme keine Haftung für Fehler in dieser Dokumentation oder für Schäden, die durch Nachahmen oder Ignorieren der Projektdokumentation entstehen. Was auch immer passiert, lieber Leser: Du bist selber Schuld!**
 
 ### Die Hardwarekomponenten
 * [[Gehäuse]]
