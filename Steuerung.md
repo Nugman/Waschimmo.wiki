@@ -1,4 +1,4 @@
-Herz der Steuerelektronik ist ein Arduino Nano. Er verarbeitet die Tastendrücke und steuert das LCD sowie das Waschprogramm. Letzteres läuft sequentiell ab, ist also verhältnismäßig simpel.
+Herz der Steuerelektronik ist ein Arduino Nano. Er verarbeitet die Tastendrücke und steuert das LCD sowie das [[Waschprogramm|Das Programm]]. Letzteres läuft sequentiell ab, ist also verhältnismäßig simpel.
 Alle benötigten Bauteile (Treiberstufen usw.) sind auf der Relaisplatine bereits enthalten. Die Schaltung beschränkt sich daher auf die Verkabelung der Komponenten.
 
 ![](https://github.com/Nugman/Waschimmo/blob/master/Waschimmo_Schaltplan.png)
@@ -19,6 +19,7 @@ Die Verteilung von 5V für Arduino, Relais und Servos geschieht mittels einer St
 * [Arduino Nano](http://www.ebay.de/itm/201494369393)
 * [Arduino Relaisplatine (2fach)](www.ebay.de/itm/301683811040)
 * [LCD mit I2C Interface](www.ebay.de/itm/172108953824)
+* [Entstörkondensator](https://www.conrad.de/de/entstoer-kondensator-radial-bedrahtet-0047-f-rifa-1-st-456128.html)
 * 4 Taster (1x Ein)
 * 1 Lochrasterplatine
 * 1 Streifenrasterplatine
