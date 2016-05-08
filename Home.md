@@ -1,6 +1,6 @@
 ## Willkommen bei der Waschimmo Dokumentation
 
-Die Dokumentation ist momentan im Aufbau. Details zum Projekt gibt es derzeit im Dual-Board: <http://www.dual-board.de/index.php?thread/59689-vorstellung-dual-waschimmo-automatic/>
+Die Dokumentation ist momentan im Aufbau. Rückfragen können gerne im Waschimmo-Thread im Dual-Board gestellt werden: <http://www.dual-board.de/index.php?thread/59689-vorstellung-dual-waschimmo-automatic/>
 
 ### Über das Projekt
 Waschimmo ist eine DIY Plattenwaschmaschine. Die Konstruktion wurde vom [Sauguino](http://www.peaceman.de/blog/index.php/sauguino-die-vollautomatische-plattenwaschmaschine)-Projekt inspiriert, Software und Hardware enstanden jedoch unabhängig und eigenständig.
