@@ -1,0 +1,2 @@
+Ich verwende zum Reinigen ein Gemisch aus 4 Teilen 99,5%igem Isopropanol (Alkohol), 6 Teilen Destilliertem Wasser sowie einem Tropfen Spüli (Zitronenduft).
+Das Spüli dient nur dazu, die Oberflächenspannung des Wassers zu brechen, nicht als Reinigungsmittel! Man braucht also wirkich nur einen Tropfen! 
