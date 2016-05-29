@@ -9,7 +9,7 @@ Der obere Schlauch wird mit Kabelbindern am Tonarm entlang nach hinten geführt 
 
 
 **Stückliste:**
-- 2,5cm Rohr (3mm innen / 5mm außen)
+- 3cm Rohr (3mm innen / 5mm außen)
 - 1m Silikonschlauch, Innendurchmesser 3mm, z.B. https://www.conrad.de/de/reely-silikonkraftstoff-schlauch-transparent-innen-32-mm-234756.html
 - Alu-Blech 15x30x2mm (Abschnitt des Alu-Bedienfeldes)
 
