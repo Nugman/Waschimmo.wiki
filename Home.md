@@ -26,6 +26,7 @@ Grundsätzlich kann das Projekt von Jedermann nachgebaut werden. Ein paar handwe
 * [[Liftantrieb]]
 * [[Wasserabscheider]]
 * [[Steuerung]]
+* Die [[Reinigungsflüssigkeit]]
 
 ### Die Software
 * [[Arduino-Grundlagen]]
