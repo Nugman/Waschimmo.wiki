@@ -21,7 +21,7 @@ In Zeile 55 muss die Variable `innerPos` so gesetzt werden, dass der Absaugarm a
 
 Lift: Zeile 522, 530, 531 (mein Wert: 40)
 
-`
+```
 void liftArm() {
   int pos = 0;
   for(pos = 0; pos < 40; pos += 1)
@@ -38,21 +38,21 @@ void lowerArm() {
     delay(25);
   }
 }
-`
+```
 
 #### Bürste
 
 Zeile 539 (mein Wert: 90)
 
-`
-     void liftBrush() {
-      for(brushPos; brushPos < 90; brushPos += 1)  
-      {
-        brushServo.write(brushPos);
-        delay(25);
-      }
-    }
-`
+```
+void liftBrush() {
+  for(brushPos; brushPos < 90; brushPos += 1)  
+  {
+     brushServo.write(brushPos);
+     delay(25);
+  }
+}
+```
 
 Die korrekten Werte müssen experimentell ermittelt werden. Ich habe mir dazu ein kleines [[Hilfsprogramm|Hardwaretest]] geschrieben, das die Servos an die jeweilige Position fährt. Die so ermittelten Werte übernimmt man in das Waschimmo-Programm.
 
