@@ -21,7 +21,8 @@ In Zeile 55 muss die Variable `innerPos` so gesetzt werden, dass der Absaugarm a
 
 Lift: Zeile 522, 530, 531 (mein Wert: 40)
 
-`void liftArm() {
+`
+void liftArm() {
   int pos = 0;
   for(pos = 0; pos < 40; pos += 1)
   {
@@ -36,13 +37,15 @@ void lowerArm() {
     liftServo.write(pos);
     delay(25);
   }
-} `
+}
+`
 
 #### Bürste
 
 Zeile 539 (mein Wert: 90)
 
-`    void liftBrush() {
+`
+     void liftBrush() {
       for(brushPos; brushPos < 90; brushPos += 1)  
       {
         brushServo.write(brushPos);
