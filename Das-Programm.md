@@ -11,8 +11,45 @@ Die Libraries müssen als ZIP-File heruntergeladen und über die Arduino-Softwar
 
 ### Lokale Anpassungen
 Je nach Aufbau der Hardware muss die Firmware noch den Gegenbenheiten angepasst werden:
+
+#### Tonarm
 In Zeile 55 muss die Variable `innerPos` so gesetzt werden, dass der Absaugarm am äußeren Rand des Plattenlabels steht. In meinem Fall muss das Servo dazu auf 96° stehen (0° ist die Ruheposition über dem Tonarmhalter).
-Der korrekte Wert muss experimentell ermittelt werden. Ich habe mir dazu ein kleines [[Hilfsprogramm|Hardwaretest]] geschrieben, das den Servo an die jeweilige Position fährt. Den so ermittelten Wert übernimmt man in das Waschimmo-Programm.
+`int innerPos = 96; // inner arm positon (right before the record label)`
+
+#### Lift
+
+Lift: Zeile 522, 530, 531 (mein Wert: 40)
+`void liftArm() {
+  int pos = 0;
+  for(pos = 0; pos < 40; pos += 1)
+  {
+    liftServo.write(pos);
+    delay(25);
+  }
+}
+void lowerArm() {
+  int pos = 40;
+  for(pos = 40; pos>=0; pos-=1)
+  {                               
+    liftServo.write(pos);
+    delay(25);
+  }
+} `
+
+#### Bürste
+
+Zeile 539 (mein Wert: 90)
+
+`    void liftBrush() {
+      for(brushPos; brushPos < 90; brushPos += 1)  
+      {
+        brushServo.write(brushPos);
+        delay(25);
+      }
+    }
+`
+
+Die korrekten Werte müssen experimentell ermittelt werden. Ich habe mir dazu ein kleines [[Hilfsprogramm|Hardwaretest]] geschrieben, das die Servos an die jeweilige Position fährt. Die so ermittelten Werte übernimmt man in das Waschimmo-Programm.
 
 ### Programmieren des Arduino
 Das Programm kann über die Arduino-Software ganz einfach per USB an den Arduino übertragen werden. Detaillierte Anleitungen dazu gibt es z.B. auf https://www.arduino.cc/en/main/howto.
