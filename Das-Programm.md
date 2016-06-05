@@ -14,11 +14,13 @@ Je nach Aufbau der Hardware muss die Firmware noch den Gegenbenheiten angepasst 
 
 #### Tonarm
 In Zeile 55 muss die Variable `innerPos` so gesetzt werden, dass der Absaugarm am äußeren Rand des Plattenlabels steht. In meinem Fall muss das Servo dazu auf 96° stehen (0° ist die Ruheposition über dem Tonarmhalter).
+
 `int innerPos = 96; // inner arm positon (right before the record label)`
 
 #### Lift
 
 Lift: Zeile 522, 530, 531 (mein Wert: 40)
+
 `void liftArm() {
   int pos = 0;
   for(pos = 0; pos < 40; pos += 1)
