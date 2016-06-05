@@ -3,4 +3,4 @@
 
 ### 1.01 
 * Die Softwareversion wird nun in der Welcome-Message angezeigt
-* Display zeigt Countdown-Timer anstelle von animierten Punkten
+* Das Display zeigt nun Countdown-Timer anstelle von animierten Punkten
