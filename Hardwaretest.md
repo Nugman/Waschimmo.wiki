@@ -4,4 +4,4 @@ Zur einfacheren Ermittlung der Endpositionen habe ich ein kleines Arduino-Progra
 
 Dieses Programm fährt die Servos alle auf 0 und danach das Bürstenservo immer zwischen beiden Positionen hin und her und macht dazwischen jeweils 2s Pause. Innerhalb der for-Schleifen wird das Servo in 1 Grad Schritten bewegt. Zwischen den Schritten gibt es 20ms Pause. Das macht die Bewegung sanfter und weniger ruckartig. Sonst würde das Servo mit vollem Drehmoment direkt an die Endposition fahren. Dabei würde es ziemlich am Gestänge reißen.
 
-Statt "brushServo" kann man auch "armServo" oder "liftServo" einsetzen. Die Werte in den for-Schleifen müssen dann entsprechend angepasst werden. Der Zielwert wird so lange im Programm angepasst und das Programm in den Ardiuno geladen bis die Position passt.
+Statt "brushServo" kann man auch "armServo" oder "liftServo" einsetzen. Die Werte in den for-Schleifen müssen dann entsprechend angepasst werden. Der Zielwert wird so lange im Programm angepasst und das Programm in den Arduino geladen bis die Position passt.
