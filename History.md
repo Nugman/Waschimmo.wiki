@@ -2,5 +2,5 @@
 * Erstes Release
 
 ### 1.01 
-* Die Softwareversion wird nun in Welcome-Message angezeigt
+* Die Softwareversion wird nun in der Welcome-Message angezeigt
 * Display zeigt Countdown-Timer anstelle von animierten Punkten
