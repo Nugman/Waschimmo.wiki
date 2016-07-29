@@ -5,7 +5,7 @@ Nach der Installation der Software und ggf. der USB-Treiber kann man das Program
 Zum Kompilieren des Programms werden folgende externe Bibliotheken benötigt:
 
 * Menusystem: https://github.com/jonblack/arduino-menusystem
-* I2C LCD: https://arduino-info.wikispaces.com/LCD-Blue-I2C
+* I2C LCD: https://github.com/fdebrabander/Arduino-LiquidCrystal-I2C-library
 
 Die Libraries müssen als ZIP-File heruntergeladen und über die Arduino-Software installiert werden (Menüpunkt "Sketch" -> "Bibliothek einbinden" -> ".ZIP Bilbiothek hinzufügen").
 
