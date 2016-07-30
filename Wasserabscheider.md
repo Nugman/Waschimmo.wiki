@@ -13,9 +13,12 @@ In der Zwischenzeit habe ich das Gurkenglas durch eine wie ich finde schönere A
 * 2m PVC Schlauch innen Ø5mm
 * 1m Silikonschlauch innen Ø3,5mm, außen Ø6mm
 
+
 * Gurkenglas
 * 2x Schlauchtülle 6mm
+
 Alternativ:
+
 * [Unterdruckbehälter](http://www.ebay.de/itm/390440544333)
 * [Federklammer](http://www.ebay.de/itm/161037173616) (Größe: 45mm)
 
