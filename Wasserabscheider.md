@@ -5,10 +5,18 @@ Ein Schlauchanschluss wird mit der Pumpe verbunden, der andere mit der Absaugvor
 
 ![](https://github.com/Nugman/Waschimmo/blob/master/img/CIMG4482.JPG)
 
-Momentan suche ich nach einer hübscheren Alternative zum Gurkenglas, die ich gerne z.B. mittels eines Flaschenhalters an der Rückwand befestigen würde.
+## Update
+In der Zwischenzeit habe ich das Gurkenglas durch eine wie ich finde schönere Alternative ersetzt. Ich habe bei ebay einen passenden [Unterdruckbehälter](http://www.ebay.de/itm/390440544333) gekauft und diesen mit einer [Federklammer](http://www.ebay.de/itm/161037173616) (Größe: 45mm passt prima) an der Rückwand befestigt.
+
 
 ###Stückliste
-* Gurkenglas
-* 2x Schlauchtülle 6mm
 * 2m PVC Schlauch innen Ø5mm
 * 1m Silikonschlauch innen Ø3,5mm, außen Ø6mm
+
+* Gurkenglas
+* 2x Schlauchtülle 6mm
+Alternativ:
+* [Unterdruckbehälter](http://www.ebay.de/itm/390440544333)
+* [Federklammer](http://www.ebay.de/itm/161037173616) (Größe: 45mm)
+
+
