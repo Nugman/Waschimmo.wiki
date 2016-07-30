@@ -1,6 +1,9 @@
 Herz der Steuerelektronik ist ein Arduino Nano. Er verarbeitet die Tastendrücke und steuert das LCD sowie das [[Waschprogramm|Das Programm]]. Letzteres läuft sequentiell ab, ist also verhältnismäßig simpel.
 Alle benötigten Bauteile (Treiberstufen usw.) sind auf der Relaisplatine bereits enthalten. Die Schaltung beschränkt sich daher auf die Verkabelung der Komponenten.
 
+Ich empfehle, die Schaltung vorab provisorisch auf einem Breadboard zusammenzustecken, um sich mit dem Arduino und den Komponenten vertraut zu machen. So kann man recht einfach die Schaltung testen und die einzelnen Komponenten vorab mit Testprogrammen ausprobieren (Taster, LCD usw.).
+Die Relaisplatine kann hierbei z.B. durch LEDs ersetzt werden (passende Vorwiderstände nicht vergessen). Die Servos kann man direkt anschließen, wenn man die Schaltung zusätzlich mit 5V versorgt. Die Versorgung per USB reicht hierfür in der Regel nicht aus.
+
 ![](https://github.com/Nugman/Waschimmo/blob/master/Waschimmo_Schaltplan.png)
 
 Anfangs hatte ich große Probleme mit Störungen im LCD: Sobald der Motor oder die Pumpe anlief, waren nur noch Hieroglyphen auf dem Display. Dies konnte ich durch die Verwendung eines I2C-LCD sowie durch abgeschirmte Kabel beheben. Außerdem habe ich der Pumpe einen [Entstörkondensator](https://www.conrad.de/de/entstoer-kondensator-radial-bedrahtet-0047-f-rifa-1-st-456128.html) (RC-Glied) verpasst.
