@@ -1,4 +1,4 @@
-Herz der Steuerelektronik ist ein Arduino Nano. Er verarbeitet die Tastendrücke und steuert das LCD sowie das [[Waschprogramm|Das Programm]]. Letzteres läuft sequentiell ab, ist also verhältnismäßig simpel.
+Herz der Steuerelektronik ist ein _Arduino Nano_. Es kann aber auch ein Arduino Uno oder ein vergleichbares Modell verwendet werden. Der Arduino verarbeitet die Tastendrücke und steuert das LCD sowie das [[Waschprogramm|Das Programm]]. Letzteres läuft sequentiell ab, ist also verhältnismäßig simpel.
 Alle benötigten Bauteile (Treiberstufen usw.) sind auf der Relaisplatine bereits enthalten. Die Schaltung beschränkt sich daher auf die Verkabelung der Komponenten.
 
 Ich empfehle, die Schaltung vorab provisorisch auf einem Breadboard zusammenzustecken, um sich mit dem Arduino und den Komponenten vertraut zu machen. So kann man recht einfach die Schaltung testen und die einzelnen Komponenten vorab mit Testprogrammen ausprobieren (Taster, LCD usw.).
