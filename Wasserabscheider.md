@@ -12,8 +12,6 @@ In der Zwischenzeit habe ich das Gurkenglas durch eine wie ich finde schönere A
 ###Stückliste
 * 2m PVC Schlauch innen Ø5mm
 * 1m Silikonschlauch innen Ø3,5mm, außen Ø6mm
-
-
 * Gurkenglas
 * 2x Schlauchtülle 6mm
 
