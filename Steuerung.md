@@ -7,7 +7,7 @@ Die Relaisplatine kann hierbei z.B. durch LEDs ersetzt werden (passende Vorwider
 ![](https://github.com/Nugman/Waschimmo/blob/master/Waschimmo_Schaltplan.png)
 
 Anfangs hatte ich große Probleme mit Störungen im LCD: Sobald der Motor oder die Pumpe anlief, waren nur noch Hieroglyphen auf dem Display. Dies konnte ich durch die Verwendung eines I2C-LCD sowie durch abgeschirmte Kabel beheben. Außerdem habe ich der Pumpe einen [Entstörkondensator](https://www.conrad.de/de/entstoer-kondensator-radial-bedrahtet-0047-f-rifa-1-st-456128.html) (RC-Glied) verpasst.
-Hinweise für die Verkabelung des I2C-LCD findet man auf https://arduino-info.wikispaces.com/LCD-Blue-I2C
+Hinweise für die Verkabelung des I2C-LCD findet man auf https://arduino-info.wikispaces.com/LCD-Blue-I2C und https://www.arduino.cc/en/Reference/Wire
 
 ![](https://github.com/Nugman/Waschimmo/blob/master/img/CIMG4500.JPG)
 
