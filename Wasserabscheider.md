@@ -8,6 +8,7 @@ Ein Schlauchanschluss wird mit der Pumpe verbunden, der andere mit der Absaugvor
 ## Update
 In der Zwischenzeit habe ich das Gurkenglas durch eine wie ich finde schönere Alternative ersetzt. Ich habe bei ebay einen passenden [Unterdruckbehälter](http://www.ebay.de/itm/390440544333) gekauft und diesen mit einer [Federklammer](http://www.ebay.de/itm/161037173616) (Größe: 45mm passt prima) an der Rückwand befestigt.
 
+![](https://github.com/Nugman/Waschimmo/blob/master/img/DSC_0336.JPG)
 
 ###Stückliste
 * 2m PVC Schlauch innen Ø5mm
