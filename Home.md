@@ -9,6 +9,7 @@ Meine Waschimmo basiert auf einem defekten Dual 1218. Allerdings kann praktisch 
 Grundsätzlich kann das Projekt von Jedermann nachgebaut werden. Ein paar handwerkliche Fähigkeiten sowie Grundlagen der Elektrotechnik und Elektronik sind aber sicher von Vorteil. Auf jeden Fall sollte man auch ohne empirische Versuchsreihen wissen, an welchem Ende der Lötkolben warm wird.
 
 Die Dokumentation erhebt keinen Anspruch auf Vollständigkeit oder Fehlerfreiheit. Mitdenken ist ausdrücklich erwünscht. Rückfragen können gerne im Waschimmo-Thread im Dual-Board gestellt werden: <http://www.dual-board.de/index.php?thread/59689-vorstellung-dual-waschimmo-automatic/>
+Ich würde mich zudem freuen, wenn erfolgreiche Nachbauer ein Foto ihres Werkes in o.g. Thread hinterlassen würden.
 
 **Teile der Schaltung arbeiten mit Netzspannung! Hierbei ist immer größte Vorsicht angesagt! Wer selbst eine Waschimmo bauen will, muß unbedingt die entsprechenden VDE-Vorschriften kennen und beachten! In Zweifelsfällen ist immer ein Fachmann zu Rate zu ziehen bzw. unter fachkundiger Aufsicht zu arbeiten!**
 
