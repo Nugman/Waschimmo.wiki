@@ -28,6 +28,7 @@ Ich würde mich zudem freuen, wenn erfolgreiche Nachbauer ein Foto ihres Werkes 
 * [[Steuerung]]
 * [[Hardwaretest]]
 * Die [[Reinigungsflüssigkeit]]
+* Der [[Labelschutz]]
 
 ### Die Software
 * [[Arduino-Grundlagen]]
